@@ -1,0 +1,41 @@
+{
+    "_id": "69bb1a49a01e01234e3db7d5",
+    "name": "Mobile",
+    "attributes": [
+        {
+            "name": "RAM",
+            "type": "select",
+            "options": [
+                "4GB",
+                "6GB",
+                "8GB"
+            ],
+            "_id": "69bb1a49a01e01234e3db7d6"
+        },
+        {
+            "name": "Processor",
+            "type": "text",
+            "options": [],
+            "_id": "69bb1a49a01e01234e3db7d7"
+        },
+        {
+            "name": "Storage",
+            "type": "select",
+            "options": [
+                "64GB",
+                "128GB"
+            ],
+            "_id": "69bb1a49a01e01234e3db7d8"
+        },
+        {
+            "name": "Color",
+            "type": "select",
+            "options": [
+                "Black",
+                "Blue"
+            ],
+            "_id": "69bb1a49a01e01234e3db7d9"
+        }
+    ],
+    "__v": 0
+}
